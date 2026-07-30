@@ -1,0 +1,187 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome}
+\usepackage[dvipsnames]{xcolor}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.53in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Yasho Mouli Karpurapu} \\
+    \vspace{1.5mm}
+    Dallas, TX $|$ (682) 240-0628 $|$ \href{mailto:yashomoulik@gmail.com}{yashomoulik@gmail.com} $|$ \href{https://linkedin.com/in/yashomouli}{linkedin.com/in/yashomouli}
+\end{center}
+
+%----------SUMMARY----------
+\small{Software engineer with 3 years of experience building AI enabled backend services, retrieval systems, data pipelines, and validation platforms for operational and device facing products. Strong in Python, Java, C++, REST APIs, SQL, Docker, CI/CD, Azure, and monitoring, with practical experience translating stakeholder needs into reliable software, testing code and data workflows, and shipping production systems across cloud and embedded environments.}
+\vspace{-2mm}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\textbf{Graduate Research Assistant} $|$ {\normalfont University of Texas at Arlington}}{\textbf{Feb 2025 -- April 2026}}{}{}
+\vspace{-10pt}
+\resumeItemListStart
+\resumeItem{Architected a Python based pantry operations platform for UTA, designing PostgreSQL schemas, LangChain retrieval flows, and coordinator workflows for intake, inventory, policy review, and student support.}
+
+\resumeItem{Developed FastAPI services for eligibility checks, item reservations, and pickup scheduling, translating pantry rules and coordinator feedback into reliable backend workflows used across weekly fulfillment operations.}
+
+\resumeItem{Built Python and SQL pipelines across visit logs, donation records, and inventory updates, helping staff identify demand shifts, low stock risks, and restocking priorities before distribution cycles.}
+
+\resumeItem{Containerized pantry APIs and analytics workflows with Docker, GitHub Actions, and monitoring checks, supporting reliable releases and cloud ready deployments for staff and campus stakeholders.}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+\resumeSubheading
+{\textbf{Software Engineer} $|$ {\normalfont Capgemini}}{\textbf{July 2022 -- July 2024}}{}{}
+\vspace{-10pt}
+\resumeItemListStart
+\resumeItem{Engineered a Python based firmware diagnostics pipeline, transforming device logs, sensor traces, and test outputs into structured defect data for QA, embedded teams, and release readiness reviews.}
+
+\resumeItem{Built backend APIs for build intake, diagnostics retrieval, and run history tracking, improving visibility into validation status, recurring failures, and qualification decisions across camera firmware variants.}
+
+\resumeItem{Refactored validation tooling into modular Python and C++ components, separating imaging, sensor, and codec checks so new and modified code was easier to test, review, and debug.}
+
+\resumeItem{Developed reporting and monitoring workflows over validation runs, surfacing failure trends, startup issues, and capture regressions to support design reviews and faster root cause analysis.}
+
+\resumeItem{Integrated validation services into Jenkins CI/CD pipelines, automating regression runs, result publishing, and release gates to shorten triage cycles and improve qualification consistency across firmware variants.}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+\resumeSubheading
+{\textbf{Software Engineer} $|$ {\normalfont Iniesta Webtech Solution Pvt Ltd}}{\textbf{March 2022 -- July 2022}}{}{}
+\vspace{-10pt}
+\resumeItemListStart
+\resumeItem{Built a customer support platform using React and Django, enabling support teams to manage real time conversations and case updates from a single browser based workflow.}
+\resumeItem{Developed REST and data processing flows over PostgreSQL, improving reliability of customer data capture when external services and webhooks responded slowly or inconsistently.}
+\resumeItem{Implemented Airflow ETL pipelines in Python and added Prometheus based monitoring, giving the team dashboards and alerts instead of relying on manual checks for pipeline health.}
+\resumeItemListEnd
+
+\vspace{1mm}
+\resumeSubHeadingListEnd
+\vspace{-7mm}
+
+%-----------PROJECTS-----------
+\section{\textbf{Projects}}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Verified HR Intelligence System} $|$ \emph{Python, FastAPI, LangChain, OpenAI APIs, FAISS, PostgreSQL, Docker, Azure}} {}
+\resumeItemListStart
+\vspace{1mm}
+\resumeItem{Built an AI driven HR intelligence system that indexed policy and candidate records with FAISS, orchestrated multi step retrieval and evaluation workflows, and exposed FastAPI endpoints through Azure hosted deployments for grounded query resolution.}
+\resumeItemListEnd
+
+\vspace{1mm}
+\resumeProjectHeading
+{\textbf{Workflow Services Platform} $|$ \emph{Java, Spring Boot, REST, PostgreSQL, MongoDB, Kafka, Docker, Jenkins, Azure}} {}
+\resumeItemListStart
+\vspace{1mm}
+\resumeItem{Implemented Spring Boot services for request intake, approvals, and status tracking, using REST APIs, PostgreSQL transactions, MongoDB read views, Kafka event flows, and Docker based CI deployments on Azure.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-3mm}
+
+%-----------TECHNICAL SKILLS-----------
+\section{\textbf{Technical Skills}}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Languages:} Python, Java, C++, C\#, JavaScript, TypeScript, SQL, Bash \\
+\textbf{Backend \& Systems:} FastAPI, Spring Boot, Node.js, REST APIs, Microservices, Distributed Systems, OOP, Design Patterns \\
+\textbf{Data \& AI:} PostgreSQL, SQL Server, MySQL, MongoDB, Kafka, Airflow, ETL Pipelines, Data Modeling, Data Validation, LangChain, OpenAI APIs, RAG Systems, FAISS, TensorFlow, Scikit learn, Model Evaluation, Data Visualization \\
+\textbf{DevOps \& Monitoring:} Jenkins, GitHub Actions, Docker, Kubernetes, CI/CD Pipelines, Testing, Prometheus, Monitoring \\
+\textbf{Cloud \& Practices:} Azure, AWS, Git, Linux, Debugging, Code Reviews, Agile Development \\
+}}
+\end{itemize}
+\vspace{-5mm}
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Master of Science in Computer Science}{\textbf{Aug 2024 -- May 2026}}
+    {University of Texas at Arlington}{GPA: 3.80}
+    \vspace{4pt}
+  \resumeSubheading
+    {Bachelor of Technology in Computer Science Engineering}{\textbf{Aug 2018 -- July 2022}}
+    {Gitam University}{}
+\resumeSubHeadingListEnd
+
+\end{document}
